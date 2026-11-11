@@ -10,6 +10,7 @@
     "backing.velcro",
     "backing.plastic",
     "backing.sew-on-pvc",
+    "backing.magnet-pvc",
     "border.merrow",
     "border.hot-cut",
     "metallicThread.price",
@@ -26,7 +27,8 @@
         "iron-on": "+$0.12 per patch",
         "velcro": "+25% per patch",
         "plastic": "+$0.12 per patch",
-        "sew-on-pvc": "FREE"
+        "sew-on-pvc": "FREE",
+        "magnet-pvc": "+$0.70 per patch"
       }
     },
     {
